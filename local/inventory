@@ -1,13 +1,28 @@
 
-[lamp_rocky]
-icinga
+[rocky]
+rocky10cloud
 
 
-[nolamp_ubuntu]
+[ubuntu]
 docker
-docker1
+grafana
+hesk
+icinga
+kanboard
 mail
-hpdockerlaptop
+ns1
+syslog
+ubuntucloud1
+ubuntuserver
+ubuntuvm
+zbookai
+
+
+[fedora]
+fedora
+
+
+
 
 
 
